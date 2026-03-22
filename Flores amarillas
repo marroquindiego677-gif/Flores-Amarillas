@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti 🌼</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to top, #fff8dc, #ffe680);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 80px;
+  color: #b8860b;
+  font-size: 40px;
+}
+
+p {
+  font-size: 22px;
+  color: #333;
+}
+
+.flor {
+  position: absolute;
+  top: -50px;
+  font-size: 30px;
+  animation: caer linear infinite;
+}
+
+@keyframes caer {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+.mensaje {
+  margin-top: 40px;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌼 Para ti 🌼</h1>
+
+<div class="mensaje">
+  <p>Hoy quería darte algo diferente...</p>
+  <p>Así que aquí tienes tus flores amarillas 💛</p>
+  <p>Porque eres alguien muy especial para mí ✨</p>
+</div>
+
+<script>
+function crearFlor() {
+  const flor = document.createElement("div");
+  flor.classList.add("flor");
+  flor.innerHTML = "🌼";
+
+  flor.style.left = Math.random() * 100 + "vw";
+  flor.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+  document.body.appendChild(flor);
+
+  setTimeout(() => {
+    flor.remove();
+  }, 5000);
+}
+
+setInterval(crearFlor, 300);
+</script>
+
+</body>
+</html>
